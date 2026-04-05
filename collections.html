@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nostra – Collections</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <p>Sign Up &amp; <strong>GET 20% OFF</strong> your first order &nbsp;|&nbsp; Free shipping on orders above ₹999</p>
+    <i class="fa-solid fa-xmark" onclick="closeAnnouncement()"></i>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Nostra</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#new-arrival">New Arrival</a></li>
+      <li><a href="index.html#most-wanted">Most Wanted</a></li>
+      <li><a href="collections.html" class="active">Collections</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="collections.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <h1>Collections</h1>
+    <p>Discover styles made for every moment</p>
+  </section>
+
+  <!-- Search & Filter -->
+  <section class="filter-section">
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()" />
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filter-btns">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('men', this)">Men</button>
+      <button class="filter-btn" onclick="filterProducts('women', this)">Women</button>
+      <button class="filter-btn" onclick="filterProducts('accessories', this)">Accessories</button>
+      <button class="filter-btn" onclick="filterProducts('kids', this)">Kids</button>
+    </div>
+
+  </section>
+
+  <!-- Products Grid -->
+  <section class="collections-section">
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-category="women" data-name="floral summer dress">
+        <div class="product-img">
+          <img src="./images/most (1).jfif" alt="Floral Summer Dress" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Floral Summer Dress</h4>
+          <p class="product-category">Women</p>
+          <div class="price"><span class="new">₹1,299</span><span class="old">₹1,999</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="men" data-name="classic linen shirt">
+        <div class="product-img">
+          <img src="./images/most (2).jfif" alt="Classic Linen Shirt" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Classic Linen Shirt</h4>
+          <p class="product-category">Men</p>
+          <div class="price"><span class="new">₹999</span><span class="old">₹1,499</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="women" data-name="boho wrap skirt">
+        <div class="product-img">
+          <img src="./images/most (3).jfif" alt="Boho Wrap Skirt" />
+          <span class="badge new-badge">New</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Boho Wrap Skirt</h4>
+          <p class="product-category">Women</p>
+          <div class="price"><span class="new">₹849</span><span class="old">₹1,299</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="men" data-name="tailored chinos">
+        <div class="product-img">
+          <img src="./images/most (4).jfif" alt="Tailored Chinos" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Tailored Chinos</h4>
+          <p class="product-category">Men</p>
+          <div class="price"><span class="new">₹1,499</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="accessories" data-name="leather crossbody bag">
+        <div class="product-img">
+          <img src="./images/most (5).jfif" alt="Leather Crossbody Bag" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Leather Crossbody Bag</h4>
+          <p class="product-category">Accessories</p>
+          <div class="price"><span class="new">₹2,199</span><span class="old">₹3,299</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="women" data-name="satin evening blouse">
+        <div class="product-img">
+          <img src="./images/most (6).jfif" alt="Satin Evening Blouse" />
+          <span class="badge new-badge">New</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Satin Evening Blouse</h4>
+          <p class="product-category">Women</p>
+          <div class="price"><span class="new">₹1,099</span><span class="old">₹1,599</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="men" data-name="urban sneakers">
+        <div class="product-img">
+          <img src="./images/most (7).jfif" alt="Urban Sneakers" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Urban Sneakers</h4>
+          <p class="product-category">Men</p>
+          <div class="price"><span class="new">₹2,999</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="accessories" data-name="minimalist watch">
+        <div class="product-img">
+          <img src="./images/most (8).jfif" alt="Minimalist Watch" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Minimalist Watch</h4>
+          <p class="product-category">Accessories</p>
+          <div class="price"><span class="new">₹3,499</span><span class="old">₹4,999</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="kids" data-name="kids printed tshirt">
+        <div class="product-img">
+          <img src="./images/kids-1.jfif" alt="Kids Printed T-Shirt" />
+          <span class="badge new-badge">New</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Kids Printed T-Shirt</h4>
+          <p class="product-category">Kids</p>
+          <div class="price"><span class="new">₹499</span><span class="old">₹799</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="kids" data-name="kids denim jacket">
+        <div class="product-img">
+          <img src="./images/kaids-2.jfif" alt="Kids Denim Jacket" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Kids Denim Jacket</h4>
+          <p class="product-category">Kids</p>
+          <div class="price"><span class="new">₹899</span><span class="old">₹1,299</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="accessories" data-name="sunglasses uv protection">
+        <div class="product-img">
+          <img src="./images/acce.jfif" alt="Sunglasses" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Sunglasses UV Protection</h4>
+          <p class="product-category">Accessories</p>
+          <div class="price"><span class="new">₹799</span><span class="old">₹1,199</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="women" data-name="casual denim jacket women">
+        <div class="product-img">
+          <img src="./images/women.jfif" alt="Casual Denim Jacket" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Casual Denim Jacket</h4>
+          <p class="product-category">Women</p>
+          <div class="price"><span class="new">₹1,799</span><span class="old">₹2,499</span></div>
+          <button class="btn-cart" onclick="showToast('Added to cart!')">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No Results Message -->
+    <div class="no-results" id="noResults" style="display:none;">
+      <i class="fa-solid fa-face-sad-tear"></i>
+      <p>No products found!</p>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Nostra</h3>
+        <p>Redefining fashion for the modern soul. Style that speaks for itself.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="collections.html">New Arrivals</a></li>
+          <li><a href="collections.html">Women</a></li>
+          <li><a href="collections.html">Men</a></li>
+          <li><a href="collections.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Nostra</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Nostra. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

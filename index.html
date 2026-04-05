@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nostra</title>
+  <!--CSS Link-->
+  <link rel="stylesheet" href="style.css" />
+  <!--font awesome Link-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <p>Sign Up &amp; <strong>GET 20% OFF</strong> your first order &nbsp;|&nbsp; Free shipping on orders above ₹999</p>
+    <i class="fa-solid fa-xmark" onclick="closeAnnouncement()"></i>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Nostra</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#new-arrival">New Arrival</a></li>
+      <li><a href="#most-wanted">Most Wanted</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="collections.html"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider">
+
+      <div class="hero-slide active">
+        <img src="./images/hero (1).jpg" alt="Hero 1" />
+        <div class="hero-content">
+          <span class="hero-tag">Summer 2024</span>
+          <h1>Level Up <br/><span>Your Style</span></h1>
+          <p>Curated collections that define the season.</p>
+          <a href="collections.html" class="btn-primary">Shop Now &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+    </div>
+
+    <!-- Slider Buttons -->
+    <button class="slide-btn prev" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="slide-btn next" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+
+    <!-- Dots -->
+    <div class="slider-dots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section class="brands-section">
+    <p class="brands-label">Our Trusted Brands</p>
+    <div class="brands-track">
+      <div class="brands-inner">
+        <span>Puma</span><span>Adidas</span><span>Nike</span><span>Zara</span>
+        <span>H&amp;M</span><span>Levi's</span><span>Gucci</span><span>Versace</span>
+        <span>Puma</span><span>Adidas</span><span>Nike</span><span>Zara</span>
+        <span>H&amp;M</span><span>Levi's</span><span>Gucci</span><span>Versace</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features-section">
+    <div class="section-header">
+      <span class="section-tag">Why Choose Us</span>
+      <h2>We Provide Best Customer Experiences</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Original Products</h3>
+        <p>100% authentic items sourced directly from verified brand partners worldwide.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Satisfaction Guarantee</h3>
+        <p>Not happy? Easy returns within 30 days. No questions asked, ever.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h3>Fast &amp; Free Shipping</h3>
+        <p>Free delivery on orders above ₹999. Express options available at checkout.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-star"></i>
+        <h3>New Arrival Everyday</h3>
+        <p>Fresh styles drop daily. Follow us to stay ahead of every trend.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="arrivals-section" id="new-arrival">
+    <div class="section-header">
+      <span class="section-tag">Fresh In</span>
+      <h2>New Arrivals</h2>
+    </div>
+    <div class="arrivals-grid">
+      <div class="arrival-card big">
+        <img src="./images/women.jpg" alt="Women's Edit" />
+        <div class="arrival-overlay">
+          <span>Women's</span>
+          <a href="collections.html" class="btn-ghost">Shop Now</a>
+        </div>
+      </div>
+      <div class="arrival-card">
+        <img src="./images/mens.jpg" alt="Men's Edit" />
+        <div class="arrival-overlay">
+          <span>Men's</span>
+          <a href="collections.html" class="btn-ghost">Shop Now</a>
+        </div>
+      </div>
+      <div class="arrival-card">
+        <img src="./images/accessoriess.jpg" alt="Accessories" />
+        <div class="arrival-overlay">
+          <span>Accessories</span>
+          <a href="collections.html" class="btn-ghost">Shop Now</a>
+        </div>
+      </div>
+      <div class="arrival-card">
+        <img src="./images/Summer Vibes.jpg" alt="Summer Vibes" />
+        <div class="arrival-overlay">
+          <span>Summer Vibes</span>
+          <a href="collections.html" class="btn-ghost">Shop Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Most Wanted -->
+  <section class="products-section" id="most-wanted">
+    <div class="section-header">
+      <span class="section-tag">Bestsellers</span>
+      <h2>Most Wanted</h2>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (1).jfif" alt="Product 1" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Floral Summer Dress</h4>
+          <div class="price"><span class="new">₹1,299</span><span class="old">₹1,999</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (2).jfif" alt="Product 2" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Classic Linen Shirt</h4>
+          <div class="price"><span class="new">₹999</span><span class="old">₹1,499</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (3).jfif" alt="Product 3" />
+          <span class="badge new-badge">New</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Boho Wrap Skirt</h4>
+          <div class="price"><span class="new">₹849</span><span class="old">₹1,299</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (4).jfif" alt="Product 4" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Tailored Chinos</h4>
+          <div class="price"><span class="new">₹1,499</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (5).jfif" alt="Product 5" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Leather Crossbody Bag</h4>
+          <div class="price"><span class="new">₹2,199</span><span class="old">₹3,299</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (6).jfif" alt="Product 6" />
+          <span class="badge new-badge">New</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Satin Evening Blouse</h4>
+          <div class="price"><span class="new">₹1,099</span><span class="old">₹1,599</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (7).jfif" alt="Product 7" />
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Urban Sneakers</h4>
+          <div class="price"><span class="new">₹2,999</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img">
+          <img src="./images/most (8).jfif" alt="Product 8" />
+          <span class="badge sale">Sale</span>
+          <button class="wish-btn" onclick="toggleWish(this)"><i class="fa-regular fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <h4>Minimalist Watch</h4>
+          <div class="price"><span class="new">₹3,499</span><span class="old">₹4,999</span></div>
+          <a href="collections.html" class="btn-cart">Add to Cart</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="center-btn">
+      <a href="collections.html" class="btn-outline">View All Collections &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Limited Offer -->
+  <section class="offer-section">
+    <div class="offer-img">
+      <img src="./images/offer.jfif" alt="Offer" />
+    </div>
+    <div class="offer-content">
+      <span class="section-tag">Limited Time</span>
+      <h2>35% OFF</h2>
+      <p>Exclusive deal for the first <strong>30 customers</strong> only.<br/>Hurry — this won't last long!</p>
+      <a href="collections.html" class="btn-primary">Shop Now &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <h2>Join Our Newsletter</h2>
+    <p>Get exclusive discounts, style inspiration, and new arrivals to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" id="emailInput" placeholder="Enter your email address" />
+      <button>Subscribe</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <h3>Nostra</h3>
+        <p>Redefining fashion for the modern soul. Style that speaks for itself.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="collections.html">New Arrivals</a></li>
+          <li><a href="collections.html">Women</a></li>
+          <li><a href="collections.html">Men</a></li>
+          <li><a href="collections.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Nostra</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Nostra. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
